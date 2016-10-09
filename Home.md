@@ -4,19 +4,19 @@ the reference documentation and tips on RetroShare.
 Articles under the [GNU General Public License](http://www.gnu.org/copyleft/gpl.html) only.
 
 ### Contents
-1. [Discover](https://github.com/RetroShare/RetroShare/wiki#discover)
-  1. [What is RetroShare?](https://github.com/RetroShare/RetroShare/wiki#what-is-retroshare)
-  2. [RetroShare is available on several OS](https://github.com/RetroShare/RetroShare/wiki#retroshare-is-available-on-several-os)
-2. [Use](https://github.com/RetroShare/RetroShare/wiki#use)
-  1. [Get started](https://github.com/RetroShare/RetroShare/wiki#get-started)
-  2. [Compile RetroShare Yourself](https://github.com/RetroShare/RetroShare/wiki#compile-it-yourself)
-  3. [Support / Get Help](https://github.com/RetroShare/RetroShare/wiki#support--get-help)
-  4. [Tips and Tricks](https://github.com/RetroShare/RetroShare/wiki#tips-and-tricks)
-  5. [More Information](https://github.com/RetroShare/RetroShare/wiki#more-information)
-3. [Contribute](https://github.com/RetroShare/RetroShare/wiki#contribute)
-  1. [How to Help the Project](https://github.com/RetroShare/RetroShare/wiki#how-to-help-the-project)
-  2. [Developers' Corner](https://github.com/RetroShare/RetroShare/wiki#developers-corner)
-  3. [External links](https://github.com/RetroShare/RetroShare/wiki#external-links)
+1. [Discover](https://github.com/RetroShare/documentation/wiki#discover)
+  1. [What is RetroShare?](https://github.com/RetroShare/documentation/wiki#what-is-retroshare)
+  2. [RetroShare is available on several OS](https://github.com/RetroShare/documentation/wiki#retroshare-is-available-on-several-os)
+2. [Use](https://github.com/RetroShare/documentation/wiki#use)
+  1. [Get started](https://github.com/RetroShare/documentation/wiki#get-started)
+  2. [Compile RetroShare Yourself](https://github.com/RetroShare/documentation/wiki#compile-it-yourself)
+  3. [Support / Get Help](https://github.com/RetroShare/documentation/wiki#support--get-help)
+  4. [Tips and Tricks](https://github.com/RetroShare/documentation/wiki#tips-and-tricks)
+  5. [More Information](https://github.com/RetroShare/documentation/wiki#more-information)
+3. [Contribute](https://github.com/RetroShare/documentation/wiki#contribute)
+  1. [How to Help the Project](https://github.com/RetroShare/documentation/wiki#how-to-help-the-project)
+  2. [Developers' Corner](https://github.com/RetroShare/documentation/wiki#developers-corner)
+  3. [External links](https://github.com/RetroShare/documentation/wiki#external-links)
 
 
 ##Discover
@@ -44,9 +44,9 @@ RetroShare team produces an [[Open Source|Open-Source]] and free software projec
 ### Compile It Yourself
 #### RetroShare
 * Main article: [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Compile)
-* [Gnu/Linux](https://github.com/RetroShare/RetroShare/wiki/Compile)
-* [Windows](https://github.com/RetroShare/RetroShare/wiki/Compile_windows)
-* [MacOSX](https://github.com/RetroShare/RetroShare/wiki/Compile_macosx)
+* [Gnu/Linux](https://github.com/RetroShare/documentation/wiki/Compile)
+* [Windows](https://github.com/RetroShare/documentation/wiki/Compile_windows)
+* [MacOSX](https://github.com/RetroShare/documentation/wiki/Compile_macosx)
 
 #### Plugins in SRC Package
 * [VOIP](https://github.com/RetroShare/RetroShare/wiki/Compile_VOIP)
