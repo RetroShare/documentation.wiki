@@ -135,3 +135,8 @@ class pqiloopback: public PQInterface
 };
 
 -------------------------------------------------------------------------------
+
+
+=== Static keyword abuse
+
+TODO: https://github.com/RetroShare/RetroShare/pull/495/commits/6655e88b3da469227464908f6164149f551e06a7 
