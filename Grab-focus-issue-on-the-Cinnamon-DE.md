@@ -16,3 +16,5 @@ and comment it out by changing as follows:
 Save the file, and restart Cinnamon.
 
 Hope this helps anybody else at their wits end with the window grabbing focus.
+
+*Update: This should work on other apps such as Skype.
