@@ -1,6 +1,7 @@
 There is an issue with Retroshare private chat window grabbing focus despite this option being disabled on the Cinnamon desktop environment.
 
 A solution that worked for me is as follows:
+
 open terminal and run the following under su:
 set org.cinnamon.notification-style=0
 
