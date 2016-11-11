@@ -4,7 +4,7 @@ RetroShare's websites list
 
 ### RetroShare public web sites 
 
-* Main web site: http://retroshare.org (before 2016 it was http://retroshare.sourceforge.net/ )
+* Main web site: http://retroshare.net (before 2016 it was http://retroshare.sourceforge.net/ )
 * Wiki: https://github.com/RetroShare/RetroShare/wiki (before 2016 it was http://retroshare.sourceforge.net/wiki/ )
 * Forum: http://retroshare.sourceforge.net/forum/ (and forums inside RetroShare)
 * Project page: https://github.com/RetroShare/RetroShare/ (before 2015 it was http://sourceforge.net/projects/retroshare/)
