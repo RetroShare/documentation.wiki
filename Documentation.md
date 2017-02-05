@@ -25,7 +25,7 @@ All pages in this namespace are licensed under the [GNU General Public License](
 
 ### Tutorials
 
-* [[Frequently Asked Questions|Frequently-Asked-Questions]]  [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Frequently_Asked_Questions:Installation_Guide)
+* [[Frequently Asked Questions|Frequently-Asked-Questions]]  [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Frequently_Asked_Questions)
 * [[Installation Guide|Documentation: Installation Guide]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Documentation:Installation_Guide)
 * [[How to backup the data of your RetroShare|Documentation: Configuration Files]]
 * [[How to run Retroshare on an additional computer|Frequently Asked Questions]]
