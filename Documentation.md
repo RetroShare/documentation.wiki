@@ -9,7 +9,7 @@ All pages in this namespace are licensed under the [GNU General Public License](
 
 * [[What is RetroShare?|What is RetroShare?]] and why another peer to peer network?
 * [[Security model|Documentation: Security Model]]
-* [[What is the Password for?|Documentation: Password]]
+* [[What is the Password for?|Documentation: Password]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Documentation:Password)
 * [[GUI|Documentation: GUI]]
 * [[GUI: options window|Documentation: Options]]
 * Communication in RetroShare:
@@ -25,8 +25,8 @@ All pages in this namespace are licensed under the [GNU General Public License](
 
 ### Tutorials
 
-* [[Frequently Asked Questions|Frequently-Asked-Questions]]
-* [[Installation Guide|Documentation: Installation Guide]]
+* [[Frequently Asked Questions|Frequently-Asked-Questions]]  [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Frequently_Asked_Questions:Installation_Guide)
+* [[Installation Guide|Documentation: Installation Guide]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Documentation:Installation_Guide)
 * [[How to backup the data of your RetroShare|Documentation: Configuration Files]]
 * [[How to run Retroshare on an additional computer|Frequently Asked Questions]]
 * [[How to run retroshare-nogui, and remote control it from Android or a webinterface|Documentation: RetroShare nogui]]
