@@ -90,7 +90,7 @@ retroshare
 
 The webUI needs to be enabled as a parameter option in retroshare-nogui:
 
-    ./retroshare-nogui --webinterface 9090 --docroot /usr/share/RetroShare06/webui/
+    ./RetroShare06-nogui --webinterface 9090 --docroot /usr/share/RetroShare06/webui/
 
 The webUI is only accessible on localhost:9090. It is advised to keep it that way so that your RS cannot be controlled using an untrusted connection.
 
