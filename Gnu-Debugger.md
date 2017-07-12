@@ -21,13 +21,13 @@
 
 Open a terminal window and locate the process number (PID) for Retroshare06 by $ top or by $ ps -eaf | grep -i retroshare06
 
-    launch gdb $ gdb
-    $ set logging on gdb.txt
-    attach gdb to the discovered RetroShare PID
-    $ attach PID
-    $ thread apply all bt full
+1. launch gdb $ gdb
+2. $ set logging on gdb.txt
+   attach gdb to the discovered RetroShare PID
+3. $ attach PID
+4. $ thread apply all bt full
     Continue using the Enter Key to extract all the stack information into the gdb.txt log file
-    $ quit
+5. $ quit
 
 Now read/investigate/report gdb.txt ( the log file generated )
 
