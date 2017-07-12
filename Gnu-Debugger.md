@@ -4,19 +4,18 @@
 
 0. In the folder where Rs executable is, open a terminal window, start gdb and follow this series of numbered steps
 
-    $ gdb
-    $ set logging on gdb-20160804.txt
-    $ handle SIGPIPE ignore nopass nostop noprint
-    $ exec-file ./RetroShare06 ( or whatever your Retroshare Gui executable filename is )
-    $ run
+1. $ gdb
+2. $ set logging on gdb-20160804.txt
+3. $ handle SIGPIPE ignore nopass nostop noprint
+4. $ exec-file ./RetroShare06 ( or whatever your Retroshare Gui executable filename is )
+5. $ run
     When Retroshare hangs/locksup or crashes then enter Control-C
-
-    thread apply all bt full
+6. thread apply all bt full
     Continue using the Enter Key to extract all the stack information into the gdb.txt log file
     When you have extracted all the stack information you can then list the top 10 backtrace threads if you optionally want.
     6a. thread apply all bt full 10
 
-    quit
+7. quit
 
 **<< If RetroShare is already running but locked/crashed >>**
 
