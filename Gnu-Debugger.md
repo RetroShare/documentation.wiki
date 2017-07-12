@@ -5,13 +5,9 @@
 0. In the folder where Rs executable is, open a terminal window, start gdb and follow this series of numbered steps
 
     $ gdb
-
     $ set logging on gdb-20160804.txt
-
     $ handle SIGPIPE ignore nopass nostop noprint
-
     $ exec-file ./RetroShare06 ( or whatever your Retroshare Gui executable filename is )
-
     $ run
     When Retroshare hangs/locksup or crashes then enter Control-C
 
