@@ -1,6 +1,7 @@
-To use gdb to catch RetroShare issues:
+**To use gdb to catch RetroShare issues:**
 
 << If Retroshare is not yet running >>
+
 0. In the folder where Rs executable is, open a terminal window, start gdb and follow this series of numbered steps
 
     $ gdb
@@ -21,7 +22,8 @@ To use gdb to catch RetroShare issues:
 
     quit
 
-<< If RetroShare is already running but locked/crashed >>
+**<< If RetroShare is already running but locked/crashed >>**
+
 Open a terminal window and locate the process number (PID) for Retroshare06 by $ top or by $ ps -eaf | grep -i retroshare06
 
     launch gdb $ gdb
@@ -36,6 +38,6 @@ Now read/investigate/report gdb.txt ( the log file generated )
 
 Save this as a text file to a Retroshare shared folder and paste the link to it in the Retroshare Devels signed forum and chat lobby so the Retroshare developers can look it over.
 
-Remember the Retroshare binary you are using the gdb debug testing utility on (RetroShare06 Gui or Nogui) must be a debug enabled Retroshare build. Add the following qmake command to set that in motion prior to your make command to compile the source code.
+**Remember the Retroshare binary you are using the gdb debug testing utility on (RetroShare06 Gui or Nogui) must be a debug enabled Retroshare build. Add the following qmake command to set that in motion prior to your make command to compile the source code.**
 
 qmake CONFIG+=debug
