@@ -19,9 +19,9 @@ Articles under the [GNU General Public License](http://www.gnu.org/copyleft/gpl.
   3. [External links](https://github.com/RetroShare/documentation/wiki#external-links)
 
 
-##Discover
+## Discover
 
-###What is RetroShare?
+### What is RetroShare?
 
 RetroShare is a [decentralized](https://en.wikipedia.org/wiki/Decentralized_computing), private and secure commmunication and sharing platform. RetroShare provides filesharing, chat, messages, forums and channels.
 
