@@ -6,7 +6,7 @@ Articles uniquement sous [GNU General Public License](http://www.gnu.org/copylef
 ## Sommaire
 1. [Découvrir](https://github.com/RetroShare/documentation/wiki/FR%3AHome#découvrir)
   1. [Ce qu'est RetroShare?](https://github.com/RetroShare/documentation/wiki/FR%3AHome#ce-quest-retroshare)
-  2. [RetroShare est disponible sur plusieurs OS](https://github.com/RetroShare/documentation/wiki/FR%3AHome#retroshare-disponible-sur-plusieurs-os)
+  2. [RetroShare est disponible sur plusieurs OS](https://github.com/RetroShare/documentation/wiki/FR%3AHome#retroshare-est-disponible-sur-plusieurs-os)
 2. [Utilisation](https://github.com/RetroShare/documentation/wiki/FR%3AHome#utilisation)
   1. [Pour commencer](https://github.com/RetroShare/documentation/wiki/FR%3AHome#pour-commencer)
   2. [Compiler RetroShare soi-même](https://github.com/RetroShare/documentation/wiki/FR%3AHome#compiler-retroshare)
@@ -27,76 +27,79 @@ RetroShare est un [réseau superposé](https://fr.wikipedia.org/wiki/Réseau_sup
 
 L'équipe de RetroShare développe et diffuse ce projet [[Open Source|Open-Source]] comme un logiciel libre distribué sous la [GNU General Public License](http://www.gnu.org/copyleft/gpl.html).
 
-* Article principal: [Ce qu'est-Retroshare|Ce qu'est Retroshare]]
+### RetroShare est disponible sous plusieurs OS
 
-### [RetroShare est disponible sous différents OS|retroshare disponible plusieurs os]
+* Liste des versions disponibles pour chaque système (Linux, Windows, MacOSX, etc): http://retroshare.sourceforge.net/downloads.html
 
-* The latest list is on: http://retroshare.sourceforge.net/downloads.html
+## Utilisation
 
-## Use
+### Pour commencer
 
-### Get started
+* [[Guide d'installation et démarrage rapide|FR:Guide-Installation]] [(Version précédente - En anglais)](http://retroshare.sourceforge.net/wiki/index.php/Documentation:Installation_Guide)
+* [[Configuration et options|FR:Configuration-et-Options]] [(Version précédente - En anglais)](http://retroshare.sourceforge.net/wiki/index.php/Configuration_and_Tools)
+* [Extensions (en anglais)](https://github.com/RetroShare/RetroShare/wiki/plugins)
 
-* [[Installation Guide, and Quickstart|Installation-Guide]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Documentation:Installation_Guide)
-* [[Options|Configuration-and-Tools]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Configuration_and_Tools)
-* [Plugins](https://github.com/RetroShare/RetroShare/wiki/plugins)
-
-### Compile It Yourself
+### Compiler Retroshare
 #### RetroShare
+(cette partie n'est pas encore traduite en Français)
 * Main article: [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Compile)
 * [Gnu/Linux](https://github.com/RetroShare/documentation/wiki/Compile)
 * [Windows](https://github.com/RetroShare/documentation/wiki/Compile_windows)
 * [MacOSX](https://github.com/RetroShare/documentation/wiki/Compile_macosx)
 
 #### Plugins in SRC Package
+(cette partie n'est pas encore traduite en Français)
 * [VOIP](https://github.com/RetroShare/RetroShare/wiki/Compile_VOIP)
 * [FeedReader](https://github.com/RetroShare/RetroShare/wiki/Compile_FeedReader)
 
-### Support / Get Help
+### Support
+(Trouver de l'aide)
+Plusieurs de ces liens commencent à être obsolètes, car l'essentiel s'échange directement dans RetroShare (donc le plus important sera de trouver des amis pour rejoindre le réseau). 
 
-* [[FAQ|Frequently-Asked-Questions]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Frequently_Asked_Questions)
+* [[FAQ|FR:Foire-aux-questions]] [(Version précédente en anglais)](http://retroshare.sourceforge.net/wiki/index.php/Frequently_Asked_Questions)
 * [[Documentation]]
-* [Web forum](http://retroshare.sourceforge.net/forum/) (official)
+* [Web forum](http://retroshare.sourceforge.net/forum/) (officiel)
 * [Change log](https://github.com/RetroShare/RetroShare/commits/master)
-* [via Webchat](https://webchat.freenode.net/?channels=retroshare%7Circ)
+* [via Webchat](https://webchat.freenode.net/?channels=retroshare%7Circ) <= cette solution est pratique pour se découvrir des amis
 
-### Tips and Tricks
+### Trucs et astuces
 
-* [[Integration with Unity (Ubuntu Natty)|Integration-with-Unity-(Ubuntu-Natty)]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Integration_with_Unity_(Ubuntu_Natty))
-* [[RetroShare Through Tor|RetroShare-Tor]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/RetroShare_Tor). Alternatively: [RetroShare/retroshare-tor-documentation](https://github.com/RetroShare/retroshare-tor-documentation)
+* Privilégiez la version portable (Tor inclus). Elle facilite l'installation et vous permet de vous connecter au réseau sans partager votre adresse IP. La version portable peut aussi être installée sur une clé usb pour avoir un "retroshare de voyage"
+* Lorsque vous voulez utiliser RetroShare sur plusieurs appareils avec la même identité, vous devez d'abord exporter les paramètres de votre clés (dans Options/Node) et vous devez parallèlement faire un export de vos contacts depuis le panneaux "Contacts" au format XML. Sur le second appareil, à la création d'un nouveau nœud (compte) choisissez les paramètres avancés pour importer votre clé puis dans les contacts importez votre liste d'amis.
+* Vous pouvez lancer plusieurs RetroShare en parallèle, notamment si vous avez besoin de privatiser complètement un réseau.
+* (en anglais) [[RetroShare via Tor ou I2P|RetroShare-Tor]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/RetroShare_Tor). En cours (en anglais): [RetroShare/retroshare-tor-documentation](https://github.com/RetroShare/retroshare-tor-documentation)
 * [[Extra plugins|Extra-plugins]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Extra_plugins)
 
-### More Information
+### Plus d'informations
 
-* [[RetroShare's websites|RetroShare-Sites]] list
-* [[RetroShare in the News|RetroShare-in-the-News]]
-* [[Contact|Contact-RetroShare]] the team
+* [[Sites documentants RetroShare|RetroShare-Sites]] (listes en anglais)
+* [[RetroShare dans les médias (en anglais)|RetroShare-in-the-News]]
+* [[Contacter|Contact-RetroShare]] l'équipe (en anglais)
 
-## Contribute
+## Contribuer
 
-### How to Help the Project
+### Aider le projet
 
-In this section, you can find how you can help and participate in the RetroShare project, you being a programmer or not.
+Quelques pistes pour aider le projet, que vous sachiez coder ou pas
 
-* [[Help RetroShare|Help-RetroShare]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Help_RetroShare)
-* [[Report Bugs|Report-Bugs]]
-* ["Contribute and help the RetroShare project" topic](http://retroshare.sourceforge.net/forum/viewforum.php?f=3), on the official forum
+* [[Aider RetroShare (en anglais)|Help-RetroShare]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Help_RetroShare)
+* [[Rapporter des bugs (en anglais)|Report-Bugs]]
+* [Fil de discussion sur le vieux forum officiel](http://retroshare.sourceforge.net/forum/viewforum.php?f=3)
 
-### Developers' Corner
+### Le coin des devs
 
-RetroShare Team is also a development community that you can join. You can help RetroShare by developing, doing artwork, doing translations ...
+L'équipe de RetroShare est une communauté de développement ouverte. Vous pouvez participer au projet en fonction de vos compétences (et vous en avez :)) en codant, traduisant et complétant la documentation et l'application, en contribuant au design esthétique et utilisateur…
 
-* [[Developer's Corner|Developers-Corner]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Developers_Corner) contains various information relevant to development: Howtos, work in progress, ...
+* [[Le coin des devs (en anglais)|Developers-Corner]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Developers_Corner) contains various information relevant to development: Howtos, work in progress, ...
 
-See also:
+Voir aussi:
+Le développement se fait désormais sur Github
+* [Bugs, solutions, code, suggestion, issues, pull requests, git](https://github.com/RetroShare/RetroShare)
 
-* [Issues, Pull requests, git](https://github.com/RetroShare/RetroShare)
-
-### External links
-* [http://retroshare.sourceforge.net/wiki/](http://retroshare.sourceforge.net/wiki/index.php/Main_Page) - Previous official RetroShare wiki (updated until 2015, will have to be moved here)
-* http://retroshare.net - RetroShare main web site
-* https://retroshareteam.wordpress.com/ - RetroShare developer blog
-* http://retroshare.wikidot.com - Unofficial wiki
-
+### Liens complémentaires
+* [http://retroshare.sourceforge.net/wiki/](http://retroshare.sourceforge.net/wiki/index.php/Main_Page) - Le wiki officiel jusqu'en 2015, avant sa migration ici.
+* http://retroshare.cc - Le site principal
+* https://retroshareteam.wordpress.com/ - Le blog des dévs où sont publiées les informations sur l'évolution du projet et l'explication des dernières nouveautés
+* http://retroshare.wikidot.com - Wiki non officiel
 ***
 _Other languages: • [[German|DE:Home]] • [[French|FR:Home]] • ‎[[Russian|RU:Home]] • [[Español|ES:Home]]_
