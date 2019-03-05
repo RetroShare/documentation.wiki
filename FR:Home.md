@@ -4,15 +4,15 @@ La documentation de références et les astuces pour RetroShare
 Articles uniquement sous [GNU General Public License](http://www.gnu.org/copyleft/gpl.html).
 
 ## Sommaire
-1. [Découvrir](https://github.com/RetroShare/documentation/wiki/FR%3AHome#decouvrir)
-  1. [Ce qu'est RetroShare?](https://github.com/RetroShare/documentation/wiki/FR%3AHome#ce-qu-est-retroshare)
+1. [Découvrir](https://github.com/RetroShare/documentation/wiki/FR%3AHome#découvrir)
+  1. [Ce qu'est RetroShare?](https://github.com/RetroShare/documentation/wiki/FR%3AHome#ce-quest-retroshare)
   2. [RetroShare est disponible sur plusieurs OS](https://github.com/RetroShare/documentation/wiki/FR%3AHome#retroshare-disponible-sur-plusieurs-os)
 2. [Utilisation](https://github.com/RetroShare/documentation/wiki/FR%3AHome#utilisation)
   1. [Pour commencer](https://github.com/RetroShare/documentation/wiki/FR%3AHome#pour-commencer)
   2. [Compiler RetroShare soi-même](https://github.com/RetroShare/documentation/wiki/FR%3AHome#compiler-retroshare)
   3. [Trouver de l'aide (Support)](https://github.com/RetroShare/documentation/wiki/FR%3AHome#support)
   4. [Trucs et astuces](https://github.com/RetroShare/documentation/wiki/FR%3AHome#trucs-et-astuces)
-  5. [Plus d'informations](https://github.com/RetroShare/documentation/wiki/FR%3AHome#plus-d-information)
+  5. [Plus d'informations](https://github.com/RetroShare/documentation/wiki/FR%3AHome#plus-dinformations)
 3. [Contribuer](https://github.com/RetroShare/documentation/wiki/FR%3AHome#contribuer)
   1. [Comment aider le projet](https://github.com/RetroShare/documentation/wiki/FR%3AHome#aider-le-projet)
   2. [Le coin des devs](https://github.com/RetroShare/documentation/wiki/FR%3AHome#coin-devs)
