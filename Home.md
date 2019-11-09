@@ -1,5 +1,57 @@
-**Welcome to RetroShare's Wiki,**
-the reference documentation and tips on RetroShare.
+# Documentation has been moved to https://retroshare.readthedocs.io/en/latest/
+
+
+<pre>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</pre>
+
+
+
+## Following content kept here just in case we want to recover something useful
 
 Articles under the [GNU General Public License](http://www.gnu.org/copyleft/gpl.html) only.
 
