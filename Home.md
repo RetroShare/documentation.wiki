@@ -97,7 +97,7 @@ RetroShare team produces an [[Open Source|Open-Source]] and free software projec
 #### RetroShare
 * Main article: [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Compile)
 * [Gnu/Linux](https://github.com/RetroShare/documentation/wiki/Compile)
-* [Windows](https://github.com/RetroShare/documentation/wiki/Compile_windows)
+* [Windows](https://github.com/RetroShare/documentation/wiki/Compilation-on-Windows)
 * [MacOSX](https://github.com/RetroShare/documentation/wiki/Compile_macosx)
 
 #### Plugins in SRC Package
