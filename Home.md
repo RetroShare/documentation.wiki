@@ -1,4 +1,4 @@
-# Documentation has been moved to https://retroshare.readthedocs.io/en/latest/
+# Documentation has been moved to https://retrosharedocs.readthedocs.io/en/latest/
 
 
 <pre>
