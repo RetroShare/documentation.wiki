@@ -83,7 +83,7 @@ RetroShare team produces an [[Open Source|Open-Source]] and free software projec
 
 ### RetroShare is available on several OS
 
-* The latest list is on: http://retroshare.sourceforge.net/downloads.html
+* The latest list is on: https://retroshare.cc/downloads.html
 
 ## Use
 
@@ -106,9 +106,7 @@ RetroShare team produces an [[Open Source|Open-Source]] and free software projec
 
 ### Support / Get Help
 
-* [[FAQ|Frequently-Asked-Questions]] [(previous wiki)](http://retroshare.sourceforge.net/wiki/index.php/Frequently_Asked_Questions)
 * [[Documentation]]
-* [Web forum](http://retroshare.sourceforge.net/forum/) (official)
 * [Change log](https://github.com/RetroShare/RetroShare/commits/master)
 * [via Webchat](https://webchat.freenode.net/?channels=retroshare%7Circ)
 
@@ -145,7 +143,6 @@ See also:
 * [Issues, Pull requests, git](https://github.com/RetroShare/RetroShare)
 
 ### External links
-* [http://retroshare.sourceforge.net/wiki/](http://retroshare.sourceforge.net/wiki/index.php/Main_Page) - Previous official RetroShare wiki (updated until 2015, will have to be moved here)
 * http://retroshare.net - RetroShare main web site
 * https://retroshareteam.wordpress.com/ - RetroShare developer blog
 * http://retroshare.wikidot.com - Unofficial wiki
